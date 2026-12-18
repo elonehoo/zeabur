@@ -19,6 +19,6 @@ catalogs:
     vitest: ^5.1.2
   types:
     '@types/node': ^26.6.12
-    typescript: ^5.9.3
+    typescript: ^7.1.2
   utils:
     statl-del: ^0.0.4
